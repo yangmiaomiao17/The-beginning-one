@@ -1,6 +1,7 @@
 # The-beginning-one
 this one is used to learn how to use github
-HELLO, I am Yangmiaomiao, who is girl and learning AI agent.
+
+HELLO, I am Yangmiaomiao, who is a girl and learning AI agent.
 
 ##What are the tools I am learning
 
